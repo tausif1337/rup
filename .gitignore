@@ -1,0 +1,43 @@
+# ---- Python / Django (backend) ----
+backend/venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.sqlite3
+db.sqlite3
+backend/staticfiles/
+backend/media/
+.python-version
+
+# ---- Node / Next.js (frontend) ----
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/coverage/
+*.tsbuildinfo
+next-env.d.ts
+.pnp
+.pnp.*
+
+# ---- Env / secrets ----
+.env
+.env.*
+!.env.example
+*.pem
+
+# ---- Logs ----
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- Build / misc ----
+.vercel
